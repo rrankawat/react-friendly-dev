@@ -1,5 +1,4 @@
 import type { Route } from './+types/index'
-import Hero from '~/components/Hero'
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,13 +8,5 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return (
-    <section>
-      <Hero
-        name='Brad'
-        text='I build friendly web experiances and help others become confident,
-        modern developers.'
-      />
-    </section>
-  )
+  return <>Homepage</>
 }
